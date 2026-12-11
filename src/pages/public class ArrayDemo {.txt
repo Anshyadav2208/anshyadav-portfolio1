@@ -1,0 +1,149 @@
+public class ArrayDemo {
+    public static void main(String[] args) {
+
+        //1. why arrays: If 1000 variables contain values of same datatype, we can store them in a single variable as group of elements
+        int x = 1;
+        int y = 2;
+        int z = 3;
+        int arr[] = {1, 2, 3};
+
+        //2. How to create an array:
+            //type[] variableName;
+        int[] arr1 = new int[10];
+//        System.out.println(arr1[2]);        //printing an element
+
+        //3. Inserting elements in array:
+//        arr1[0] = 0;
+//        arr1[1] = 1;
+//        arr1[2] = 2;
+        //this was repetitive, so we use for loop
+        for (int i = 0; i < arr1.length; i++) {
+            arr1[i] = i;
+        }
+
+        int[] arr2 = {1,2,3,4};
+
+        //4. Traversing an array
+        System.out.println(arr2);  //does not work
+        System.out.println(arr2.toString());    //does not work
+        System.out.println(Arrays.toString(arr2));
+
+        for (int i = 0; i < arr2.length; i++) {
+            System.out.println(arr2[i]);
+        }
+
+        //we can use forEach loop also for traversing, but it only works on group of elements like collection
+        for(int i : arr2){
+            System.out.println(i);
+        }
+
+        //5. search an element in an array
+        int arr5[] = {1,4,2,55, 7, -2};
+        for (int i : arr5) {
+            if (i==55){
+                System.out.println("Found");
+            }
+        }
+
+        //6. Find max element:
+        int[] arr6 = new int[5];
+        arr6[0] = 2;
+        arr6[1] = 12;
+        arr6[2] = 4322;
+        arr6[3] = -32;
+        arr6[4] = 22;
+        int res = Integer.MIN_VALUE;
+        for(int i: arr6){
+            if(i>res){
+                res = i;
+            }
+        }
+        System.out.println(res);
+
+        //7. print array in reverse order
+        int[] arr7 = {1, 3,43, 4, 345, 53,5,4};
+        for (int i = arr7.length-1; i >=0 ; i--) {
+            System.out.println(arr7[i]);
+        }
+
+        //8. sum of array:
+        int[] arr8 = {-2, 4, 55, -4, 11, -55, 11, 2};
+        int sum = 0;
+        for(int i: arr8){
+            sum += i;
+        }
+        System.out.println("Sum: "+sum);
+
+    }
+}
+
+------------------------------------------------------------------------
+-> 2D Arrays:
+public class TwoDArrayDemo {
+    public static void main(String[] args) {
+//        int[][] arr = new int[3][3];
+        int[][] arr = {
+                {1,2,3},
+                {4,5,6},
+                {7,8,9}
+        };
+
+        //method 1 of printing
+        for (int i = 0; i < arr.length; i++) {
+//            System.out.println(arr[i]);       //this will print just hashcode
+            System.out.println(Arrays.toString(arr[i]));    //this can be used
+        }
+
+        //method 2 of printing
+        for (int i = 0; i < arr.length; i++) {
+//            System.out.println(arr[i]);       //this will print just hashcode
+//            System.out.println(Arrays.toString(arr[i]));    //this can be used or
+            for (int j = 0; j < arr.length; j++) {
+                System.out.println(arr[i][j]);
+            }
+        }
+
+        char[][] charArray = new char[3][2];
+        charArray[0][0] = 'a';
+        charArray[0][1] = 'b';
+        charArray[1][0] = 'c';
+        charArray[1][1] = 'd';
+        charArray[2][0] = 'e';
+        charArray[2][1] = 'f';
+
+        for (int i = 0; i < charArray.length; i++) {
+            System.out.println(Arrays.toString(charArray[i]));
+        }
+
+        for (int i = 0; i < charArray.length; i++) {
+            for (int j = 0; j < charArray[i].length; j++) {
+                System.out.print(charArray[i][j]+" ");
+            }
+            System.out.println();
+        }
+
+        //jagged array: arrays of different length arrays
+        char[][] jaggedArray = new char[3][];
+        jaggedArray[0] = new char[2];
+        jaggedArray[1] = new char[3];
+        jaggedArray[2] = new char[2];
+        jaggedArray[0][0] = 'a';
+        jaggedArray[0][1] = 'b';
+        jaggedArray[1][0] = 'c';
+        jaggedArray[1][1] = 'd';
+        jaggedArray[1][2] = 'd';
+        jaggedArray[2][0] = 'e';
+        jaggedArray[2][1] = 'f';
+
+        for (int i = 0; i < jaggedArray.length; i++) {
+            System.out.println(Arrays.toString(jaggedArray[i]));
+        }
+
+    }
+}
+
+
+
+
+
+
