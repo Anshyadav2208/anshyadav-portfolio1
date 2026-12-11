@@ -342,15 +342,15 @@ export const credentialGroups = [
   },
 ];
 
-  export const academicDocuments = [
+ export const academicDocuments = [
   {
     title: "Technical Resume",
-    description: "Resume for software development and technical opportunities.",
+    description: "Resume for technical opportunities.",
     path: "/assets/resume/ansh-yadav-resume.pdf",
   },
   {
     title: "Off-Campus Resume",
-    description: "Resume for off-campus job applications and opportunities.",
+    description: "Resume for off-campus opportunities.",
     path: "/assets/resume/Ansh_offcampus_resume22.pdf",
   },
 ];
