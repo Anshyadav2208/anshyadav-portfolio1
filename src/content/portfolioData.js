@@ -342,21 +342,16 @@ export const credentialGroups = [
   },
 ];
 
-export const academicDocuments = [
+  export const academicDocuments = [
   {
-    title: "Resume",
-    description: "Current resume for technical opportunities and profile review.",
+    title: "Technical Resume",
+    description: "Resume for software development and technical opportunities.",
     path: "/assets/resume/ansh-yadav-resume.pdf",
   },
   {
-    title: "10th and 12th Marksheets",
-    description: "School academic records compiled in a single document.",
-    path: "/assets/docs/10th-12th-marksheets.pdf",
-  },
-  {
-    title: "RGPV Marksheets",
-    description: "University marksheets and academic performance records.",
-    path: "/assets/docs/rgpv-marksheets.pdf",
+    title: "Off-Campus Resume",
+    description: "Resume for off-campus job applications and opportunities.",
+    path: "/assets/resume/Ansh_offcampus_resume22.pdf",
   },
 ];
 
