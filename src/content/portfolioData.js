@@ -110,8 +110,8 @@ export const featuredProjects = [
       "A project report focused on a digital companion experience for pilgrims, aimed at making navigation, information access, and real-world utility more accessible.",
     techStack: ["Product Design", "Web Application", "Problem Solving"],
     image: "/assets/projects/project-tirthsaathi-cover.jpg",
-    githubUrl: "",
-    demoUrl: "",
+    githubUrl: "https://github.com/Anshyadav2208/TirthSaathi",
+    demoUrl: "https://tirth-saathi.vercel.app/",
     outcomes: [
       "Documented as a B.Tech project report submitted to RGPV.",
       "Represents team-based solution building around a practical public-use scenario.",
